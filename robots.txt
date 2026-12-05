@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poseidon0152.github.io/sitemap.xml
